@@ -1,6 +1,11 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "warung masak zee",
+  "packageName": "com.zee",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "camera",
+    "location",
+    "notification",
+    "vibrate"
+  ]
 }
